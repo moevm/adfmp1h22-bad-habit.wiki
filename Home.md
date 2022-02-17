@@ -73,5 +73,5 @@ _Альтернативный сценарий:_
     4)Пользователь не получает оповещения от приложения
 
 ## Макет приложения
-
+<img src="https://github.com/moevm/adfmp1h22-bad-habit/blob/main/screens.PNG"> </img>
 
