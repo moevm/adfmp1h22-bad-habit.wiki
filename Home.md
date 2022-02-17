@@ -87,5 +87,5 @@ _Альтернативный сценарий:_
     2)Пользователь не видит совет на начальной странице
 
 ## Макет приложения
-<img src="https://github.com/moevm/adfmp1h22-bad-habit/blob/main/screens.PNG"> </img>
+<img src="https://github.com/moevm/adfmp1h22-bad-habit/blob/main/Design.PNG"> </img>
 
