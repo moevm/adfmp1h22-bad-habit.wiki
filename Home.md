@@ -145,3 +145,6 @@ _Альтернативный сценарий:_
 ## Макет приложения
 <img src="https://github.com/moevm/adfmp1h22-bad-habit/blob/main/Design.PNG"> </img>
 
+## Скринкаст работы приложения
+https://drive.google.com/file/d/1mEdZoOi6ZiK_o6cizU5EUucuAOzdqek4/view?usp=sharing
+
