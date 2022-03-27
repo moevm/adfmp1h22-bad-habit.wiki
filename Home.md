@@ -148,3 +148,6 @@ _Альтернативный сценарий:_
 ## Скринкаст работы приложения
 https://drive.google.com/file/d/1Sq1qLx9Z_mC8TFR6Awke7jXCEMHmIGaM/view?usp=sharing
 
+## Скринкаст App is ready
+https://drive.google.com/file/d/18hUULYMS6ALHemvCI-aDn6W4AWg2IyX4/view?usp=sharing
+
